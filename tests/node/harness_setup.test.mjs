@@ -330,7 +330,6 @@ test('Antigravity registers the relay in mcp_config.json and hooks in hooks.json
       command: node,
       args: [adapter, ...f.command],
       timeoutSeconds: 3_600,
-      tools: { js: { eager: true }, js_reset: { eager: true } },
     },
   });
   const hooks = readJson(hooksPath);
